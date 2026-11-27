@@ -1,0 +1,25 @@
+# Локальные и системные файлы
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Ll]ogs/
+[Uu]serSettings/
+*.csproj
+*.sln
+.vs/
+
+# Python / раннер
+__pycache__/
+*.pyc
+*.joblib
+pump_synthetic.csv
+exchange/*.json
+run_*.txt
+*.bak
